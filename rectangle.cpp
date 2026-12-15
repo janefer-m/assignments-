@@ -68,3 +68,4 @@ int main() {
     cout << "Perimeter: " << rectangle2.calculatePerimeter() << endl;
 
     return 0;
+}
